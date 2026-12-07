@@ -49,7 +49,7 @@
 
 
 4. 배포 주소
-- https://rudalsl-min.github.io/portfolio/
+- https://rudalsl-min.github.io/portfolio/ 
 
 
 [AI 사용 서약]
