@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GYEONG MIN LEE Portfolio</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <a class="logo" href="#hero">GYEONG MIN LEE</a>
+    <button class="hamburger" id="hamburger-btn" type="button">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav>
+      <ul class="menu" id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-text">
+        <p class="hero-hello">저의 포트폴리오에 방문하신 걸 환영합니다!</p>
+        <h1 class="hero-name">GYEONG MIN LEE</h1>
+        <p class="hero-intro">미래의 기획, 개발자를 꿈꾸고 있습니다.</p>
+        <a class="btn" href="#projects">View Projects ↓</a>
+      </div>
+      <div class="hero-photo">
+        <img src="images/profile-cut.png" alt="이경민 프로필 사진">
+        <!-- 액자 모서리 4개 -->
+        <span class="corner corner-lt"></span>
+        <span class="corner corner-rt"></span>
+        <span class="corner corner-lb"></span>
+        <span class="corner corner-rb"></span>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <h2 class="sec-title" data-aos="fade-right">About</h2>
+      <div class="about-box" data-aos="fade-up">
+        <img class="about-photo" src="images/profile.jpg" alt="이경민 증명사진">
+        <div class="about-text">
+          <h3 class="about-name">이경민 <span>GYEONG MIN LEE</span></h3>
+          <p>안녕하세요! 사용자를 위한 서비스를 기획, 개발을 공부하게 위해 대학교에 재학 중인 학생입니다.</p>
+          <ul class="info-list">
+            <li><b>전공</b><span>성신여자대학교 서비스디자인공학과 1학년</span></li>
+            <li><b>관심 분야</b><span>웰니스 서비스 기획, 개발</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-tint" id="skills">
+      <h2 class="sec-title" data-aos="fade-right">Skills</h2>
+      <ul class="skill-list">
+        <li class="skill-card" data-aos="fade-up">
+          <h3>Design</h3>
+          <p class="tool"><img src="images/figma.png" alt="Figma 로고">Figma</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <h2 class="sec-title" data-aos="fade-right">Projects</h2>
+      <ul class="project-list">
+        <li class="project-card" data-aos="fade-up">
+          <button class="project-btn" id="open1" type="button">
+            <div class="thumb"><img src="images/work1.png" alt="The Joy of SDE 행사 포스터"></div>
+            <div class="project-info">
+              <span class="category">포스터 디자인</span>
+              <h3>The Joy of SDE</h3>
+              <p>2026 서디공의 낙(樂) 행사 포스터</p>
+            </div>
+          </button>
+        </li>
+        <li class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <button class="project-btn" id="open2" type="button">
+            <div class="thumb"><img src="images/work2.png" alt="KiNi PLAN 앱 화면 4개"></div>
+            <div class="project-info">
+              <span class="category">앱 서비스 기획</span>
+              <h3>KiNi PLAN</h3>
+              <p>건강 목표에 맞는 한 달 식단 제공 서비스</p>
+            </div>
+          </button>
+        </li>
+        <li class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <button class="project-btn" id="open3" type="button">
+            <div class="thumb"><img src="images/work3.jpg" alt="짝서디공 인스타 홍보물"></div>
+            <div class="project-info">
+              <span class="category">웹 화면 디자인</span>
+              <h3>짝서디공 2026</h3>
+              <p>미니홈피 형식의 짝서디공 화면</p>
+            </div>
+          </button>
+        </li>
+        <li class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <button class="project-btn" id="open4" type="button">
+            <div class="thumb"><img src="images/work4-1.jpg" alt="Rêve Rou 브랜딩 표지"></div>
+            <div class="project-info">
+              <span class="category">개인 PR 브랜딩</span>
+              <h3>Rêve Rou</h3>
+              <p>꿈 기록 앱 서비스 브랜딩</p>
+            </div>
+          </button>
+        </li>
+        <li class="project-card" data-aos="fade-up">
+          <button class="project-btn" id="open5" type="button">
+            <div class="thumb thumb-video"><img src="images/work5.jpg" alt="POV. 수룡이의 룩북 영상"><span class="play">▶ PLAY</span></div>
+            <div class="project-info">
+              <span class="category">SNS 홍보 영상</span>
+              <h3>POV. 수룡이의 룩북</h3>
+              <p>성신 SNS 홍보 영상 제작 공모전 참가작품</p>
+            </div>
+          </button>
+        </li>
+      </ul>
+
+      <!-- 진행 중인 프로젝트 -->
+      <div class="ongoing" data-aos="fade-up">
+        <h3 class="ongoing-title">Now in Progress</h3>
+        <ul class="ongoing-list">
+          <li>
+            <span class="badge">진행 중</span>
+            <b>무키 서포터즈</b>
+            <span class="ongoing-desc">K-Mooc 강의 홍보 사이트 제작</span>
+          </li>
+          <li>
+            <span class="badge">진행 중</span>
+            <b>포토 인사이트 크루</b>
+            <span class="ongoing-desc">보정 앱 비교 분석</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-tint" id="contact">
+      <h2 class="sec-title" data-aos="fade-right">Contact</h2>
+      <div class="contact-box" data-aos="fade-up">
+        <p class="contact-lead">지금까지 저의 포트폴리오를 시청해 주셔서 감사합니다!</p>
+        <ul class="contact-list">
+          <li><b>Email</b><a href="mailto:20261293@sungshin.ac.kr">20261293@sungshin.ac.kr</a></li>
+          <li><b>Instagram</b><a href="https://instagram.com/alwkfdl" target="_blank">@alwkfdl</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 GYEONG MIN LEE</p>
+    <a href="#hero">Back to top ↑</a>
+  </footer>
+
+  <!-- ===== 작품 5개 ===== -->
+  <div class="modal" id="modal1">
+    <div class="modal-box">
+      <button class="modal-close" id="close1" type="button">✕</button>
+      <div class="modal-text">
+        <span class="category">과 행사 포스터 디자인</span>
+        <h3>The Joy of SDE</h3>
+        <p>2026 서디공의 낙(樂) 행사 포스터입니다. 과 학우들이 학과와 더 친해지고, 학생회 행사에 관심을 가질 수 있게끔 하기 위해 행사를 진행하였습니다.</p>
+      </div>
+      <div class="modal-imgs single">
+        <img src="images/work1.png" alt="The Joy of SDE 행사 포스터">
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal2">
+    <div class="modal-box">
+      <button class="modal-close" id="close2" type="button">✕</button>
+      <div class="modal-text">
+        <span class="category">앱 서비스 기획</span>
+        <h3>KiNi PLAN</h3>
+        <p>사용자의 건강 목표에 맞는 식단을 제공하는 앱 서비스 기획입니다. 피그마 앱을 활용하여 앱 목적부터 디자인까지 모두 구현하였습니다.</p>
+      </div>
+      <div class="modal-imgs single">
+        <img src="images/work2.png" alt="KiNi PLAN 앱 화면 4개">
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal3">
+    <div class="modal-box">
+      <button class="modal-close" id="close3" type="button">✕</button>
+      <div class="modal-text">
+        <span class="category">웹 화면 디자인</span>
+        <h3>짝서디공</h3>
+        <p>짝서디공 인스타 홍보물 입니다. 미니홈피를 컨셉으로 선택하여 제작하였습니다.</p>
+      </div>
+      <div class="modal-imgs single">
+        <img src="images/work3.jpg" alt="짝서디공 인스타 홍보물">
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal4">
+    <div class="modal-box">
+      <button class="modal-close" id="close4" type="button">✕</button>
+      <div class="modal-text">
+        <span class="category">개인 PR 브랜딩</span>
+        <h3>Rêve Rou</h3>
+        <p>개인 PR을 바탕으로 브랜딩을 진행하였습니다. 저의 이미지와 어울리는 색감을 선택하고, 제작하고 싶은 앱을 구상하여 브랜딩을 진행하였습니다.</p>
+      </div>
+      <div class="modal-imgs">
+        <img src="images/work4-1.jpg" alt="Rêve Rou 1쪽">
+        <img src="images/work4-2.jpg" alt="Rêve Rou 2쪽">
+        <img src="images/work4-3.jpg" alt="Rêve Rou 3쪽">
+        <img src="images/work4-4.jpg" alt="Rêve Rou 4쪽">
+        <img src="images/work4-5.jpg" alt="Rêve Rou 5쪽">
+        <img src="images/work4-6.jpg" alt="Rêve Rou 6쪽">
+        <img src="images/work4-7.jpg" alt="Rêve Rou 7쪽">
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal5">
+    <div class="modal-box">
+      <button class="modal-close" id="close5" type="button">✕</button>
+      <div class="modal-text">
+        <span class="category">SNS 홍보 영상</span>
+        <h3>POV. 수룡이의 룩북</h3>
+        <p>성신 SNS 홍보 영상 제작 공모전에 참가한 영상입니다. 학교 및 마스코트 홍보를 목적으로 학우들이 쉽게 접근할 수 있도록 ai영상 툴을 활용해 제작하였습니다.</p>
+      </div>
+      <div class="modal-imgs single video-box">
+        <video src="images/work5.mp4" controls poster="images/work5.jpg"></video>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
